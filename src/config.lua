@@ -1,0 +1,3 @@
+DEBUG_LOGGING = false;
+SECRETS_FILE_NAME = "src.secrets";
+TIMEOUT = 60;
